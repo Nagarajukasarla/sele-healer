@@ -1,0 +1,16 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "input": "shirt"
+        },
+        {
+            "id": 2,
+            "input": "pants"
+        },
+        {
+            "id": 3,
+            "input": "silk"
+        }
+    ]
+}
